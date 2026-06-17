@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash scripts/convert-book.sh:*)",
+      "Bash(bash scripts/setup.sh:*)"
+    ]
+  }
+}

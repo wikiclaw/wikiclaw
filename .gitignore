@@ -1,0 +1,12 @@
+# Local Python virtualenv for the markitdown converter — never push this.
+.venv/
+.obsidian/
+
+# Python cruft
+__pycache__/
+*.pyc
+
+# Editor swap/backup files
+*.kate-swp
+*.swp
+*~
